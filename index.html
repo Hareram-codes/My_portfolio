@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hareram Patel — Portfolio</title>
+  <meta name="description"
+    content="Hareram Patel — MERN Stack Developer. Interactive portfolio with modern UI, particles, EmailJS contact." />
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Particle canvas (background) -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- Theme Toggle -->
+  <div class="theme-toggle" title="Toggle theme">
+    <input type="checkbox" id="themeSwitch">
+    <label for="themeSwitch" class="switch" aria-hidden="true"></label>
+  </div>
+
+  <!-- NAV -->
+  <header class="site-header" id="top">
+    <div class="container nav-row">
+      <div class="brand">
+        <div class="logo">HP</div>
+        <div class="brand-text">
+          <div class="name">Hareram Patel</div>
+          <div class="role">MERN Stack Developer</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="downloadResume" class="btn small">Resume</button>
+        <button id="hireBtn" class="btn ghost">Hire</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="badge">Available • Open to work</div>
+          <h1>Hi, I'm <span class="accent">Hareram Patel</span></h1>
+          <p class="subtitle">I design & build performant, accessible, and beautiful web applications.</p>
+
+          <div class="typing" aria-live="polite"><span class="typing-text"></span></div>
+
+          <p class="lead">Specializing in the MERN stack — I build scalable APIs, intuitive UIs and delightful
+            micro-interactions.</p>
+
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn outline" href="#contact">Let's talk</a>
+          </div>
+
+          <div class="quick-stats">
+            <div class="stat"><strong>3</strong><span>Projects</span></div>
+            <div class="stat"><strong>1+</strong><span>Years Experience</span></div>
+            <div class="stat"><strong>Gold</strong><span>Awards</span></div>
+          </div>
+        </div>
+
+        <aside class="hero-right" aria-hidden="false">
+          <div class="profile-card">
+            <div class="avatar">HR</div>
+            <div class="info">
+              <div class="name">Hareram Patel</div>
+              <div class="meta">MERN Stack Developer • Hanumant Technology</div>
+              <div class="links">
+                <a href="mailto:mrhareram7713@gmail.com" aria-label="Email">✉️</a>
+                <a href="#" aria-label="GitHub">🐙</a>
+                <a href="#" aria-label="LinkedIn">💼</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-cards">
+            <figure class="preview">
+              <img src="https://public-files.gumroad.com/phuc0nhqsdfq1ui6jkn5sgud301g" alt="Expense Tracker preview">
+              <figcaption>Expense Tracker · Chart.js</figcaption>
+            </figure>
+            <figure class="preview">
+              <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/f98eb6177449205.64d631cc72f17.png"
+                alt="Weather app preview">
+              <figcaption>Weather App · OpenWeather API</figcaption>
+            </figure>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Motivated and detail-oriented MERN Stack Developer with hands-on experience in designing, developing, and
+              deploying scalable full-stack web applications. Proficient in MongoDB, Express, React, Node, JavaScript
+              (ES6+), Tailwind CSS, Material UI, and REST APIs. Strong understanding of Agile methodologies, version
+              control (Git/GitHub), and CI/CD pipelines.</p>
+            <p>I focus on accessibility, performance and delightful interfaces — combining design thinking with
+              pragmatic engineering.</p>
+
+            <div class="cta-row">
+              <a class="btn primary" href="#projects">See my work</a>
+              <a class="btn outline" href="#contact">Contact</a>
+            </div>
+          </div>
+
+          <div class="skills-cards">
+            <div class="card small-card">
+              <div class="icon">⚡</div>
+              <div>
+                <div class="title">Fast Front-ends</div>
+                <div class="desc">Optimized React & vanilla JS for performance.</div>
+              </div>
+            </div>
+            <div class="card small-card">
+              <div class="icon">🔒</div>
+              <div>
+                <div class="title">Secure APIs</div>
+                <div class="desc">RESTful APIs with JWT and validation.</div>
+              </div>
+            </div>
+            <div class="card small-card">
+              <div class="icon">🎯</div>
+              <div>
+                <div class="title">UX Driven</div>
+                <div class="desc">Micro-interactions & accessibility-first.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h4>Technical</h4>
+            <ul class="skill-list">
+              <li><span class="skill-name">HTML5</span><span class="skill-level">95%</span></li>
+              <li><span class="skill-name">CSS3 / Tailwind</span><span class="skill-level">90%</span></li>
+              <li><span class="skill-name">JavaScript (ES6+)</span><span class="skill-level">88%</span></li>
+              <li><span class="skill-name">React.js</span><span class="skill-level">85%</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-block">
+            <h4>Backend & Tools</h4>
+            <ul class="skill-list">
+              <li><span class="skill-name">Node.js / Express</span><span class="skill-level">82%</span></li>
+              <li><span class="skill-name">MongoDB</span><span class="skill-level">80%</span></li>
+              <li><span class="skill-name">Git / GitHub</span><span class="skill-level">88%</span></li>
+              <li><span class="skill-name">Vercel / Netlify</span><span class="skill-level">80%</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-block visual-block">
+            <h4>Soft Skills</h4>
+            <div class="soft-grid">
+              <div class="pill">Problem Solving</div>
+              <div class="pill">Collaboration</div>
+              <div class="pill">Adaptability</div>
+              <div class="pill">Time Management</div>
+              <div class="pill">Communication</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION (visual timeline) -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline-visual">
+          <div class="timeline-item">
+            <div class="dot">🎓</div>
+            <div class="card">
+              <h4>Diploma in Computer Science Engineering</h4>
+              <div class="meta">SIT College, Meerut — BTE, Uttar Pradesh</div>
+              <div class="period">2022 — 2024</div>
+            </div>
+          </div>
+
+          <div class="timeline-item reverse">
+            <div class="dot">🏫</div>
+            <div class="card">
+              <h4>Class 12th</h4>
+              <div class="meta">Buddha Inter College, Kushinagar — Uttar Pradesh Board</div>
+              <div class="period">2020 — 2022</div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="dot">📘</div>
+            <div class="card">
+              <h4>Class 10th</h4>
+              <div class="meta">Buddha Inter College, Kushinagar — Uttar Pradesh Board</div>
+              <div class="period">2018 — 2020</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <!-- Project card (expandable) -->
+          <article class="project"
+            data-proj='{"title":"Expense Tracker","tech":"HTML,CSS,JS,Chart.js","desc":"Expense tracking with charts & local persistence."}'>
+            <img src="https://public-files.gumroad.com/phuc0nhqsdfq1ui6jkn5sgud301g" alt="Expense Tracker screenshot">
+            <div class="proj-body">
+
+              
+              <h3>Expense Tracker</h3>
+              <p>Responsive expense tracker with Chart.js visualizations and LocalStorage persistence.</p>
+              <div class="proj-tags"><span>HTML</span><span>JS</span><span>Chart.js</span></div>
+              <div class="proj-actions">
+                <a class="btn small" href="https://expence-tracker-sooty.vercel.app/">Preview</button>
+                <a class="btn ghost" href="https://github.com/Hareram-codes/Expence-Tracker">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project"
+            data-proj='{"title":"Weather App","tech":"React,OpenWeather","desc":"Real-time weather using OpenWeatherMap API."}'>
+            <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/f98eb6177449205.64d631cc72f17.png"
+              alt="Weather App screenshot">
+            <div class="proj-body">
+              <h3>Weather App</h3>
+              <p>Built with React and OpenWeatherMap API — mobile-first responsive UI.</p>
+              <div class="proj-tags"><span>React</span><span>API</span></div>
+              <div class="proj-actions">
+                <a class="btn small" href="https://weatherapp-umber-phi.vercel.app/"> Preview</a>
+                <a class="btn ghost" href="https://github.com/Hareram-codes/weatherapp">Code</a>
+
+              </div>
+            </div>
+          </article>
+
+          <article class="project"
+            data-proj='{"title":"Typing Speed Test","tech":"Html,Css,js" ,"desc":"Real-time typing speed test with WPM, accuracy, and timer."}'>
+            <img
+              src="https://www.lifewire.com/thmb/RuktP9_VArQJHSKkNs32HgimHoU=/2122x1413/filters:fill(auto,1)/GettyImages-503847963-579be8ba3df78c32768aaec8.jpg"
+              alt="Typing Test screenshot">
+
+            <div class="proj-body">
+              <h3>Typing Speed Test</h3>
+              <p>Real-time typing test with WPM, accuracy tracking, and clean UI.</p>
+
+              <div class="proj-tags">
+                <span>Html</span>
+                <span>css</span>
+                <span>JS</span>
+              </div>
+
+              <div class="proj-actions">
+                 <a class="btn small" href="https://typingmodel.netlify.app/">Preview</button>
+                <a class="btn ghost" href="https://github.com/Hareram-codes/Typing-main">Code</a>
+              </div>
+
+              
+            </div>
+
+        </div>
+        </article>
+      </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Get in touch, check achievements, or quick info</p>
+
+        <div class="contact-grid">
+
+          <!-- 1. CONTACT FORM -->
+          <form id="contact-form">
+            <h3>Send a Message</h3>
+
+            <p id="formStatus" class="form-status"></p>
+
+            <div class="input-group">
+              <label>Name</label>
+              <input type="text" id="name" placeholder="Your name" required>
+            </div>
+
+            <div class="input-group">
+              <label>Email</label>
+              <input type="email" id="email" placeholder="Your email" required>
+            </div>
+
+            <div class="input-group">
+              <label>Message</label>
+              <textarea id="message" placeholder="Your message" required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+          </form>
+
+          <!-- 2. ACHIEVEMENTS -->
+          <div class="achievements">
+            <h3>Achievements</h3>
+
+            <div class="achievement-card">
+              <strong>5+</strong>
+              <span>Projects Completed</span>
+            </div>
+
+            <div class="achievement-card">
+              <strong>5</strong>
+              <span>Awards Won</span>
+            </div>
+
+            <div class="achievement-card">
+              <strong>1</strong>
+              <span>Years Experience</span>
+            </div>
+          </div>
+
+          <!-- 3. QUICK INFO -->
+          <div class="quick-info">
+            <h3>Quick Info</h3>
+
+            <div class="quick-info-item">
+              <span>📧 hareram.codes@gmail.com</span>
+            </div>
+
+            <div class="quick-info-item">
+              <span>📞 +91 87958 27713</span>
+            </div>
+
+            <div class="quick-info-item">
+              <span>📍 Uttar Pradesh, India</span>
+            </div>
+            <div class="quick-info-item">
+              <a href="https://github.com/Hareram-codes" class=" text-white">github</a>
+              <div>
+                <a href="https://www.linkedin.com/in/hareram-patel-72282838a/">Linkdin</a>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Hareram Patel • Built with ❤️ • MERN</div>
+  </footer>
+
+  <!-- Modal for project previews -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
